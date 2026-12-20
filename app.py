@@ -583,7 +583,7 @@ with tab2:
 with tab3:
     images_tab()
 
-CONTACT_EMAIL = "your-email@example.com"  # <-- replace with your real email
+CONTACT_EMAIL = "dailytrendyus@gmail.com"  # <-- replace with your real email
 
 with st.expander("🔒 Privacy & ⚖️ Terms of use"):
     st.markdown(
@@ -606,7 +606,7 @@ with st.expander("🔒 Privacy & ⚖️ Terms of use"):
   resulting from the use of this tool, or from its unavailability.
 - These terms may change at any time.
 
-**Contact:** {CONTACT_EMAIL}
+**Contact:** {dailytrendyus@gmail.com}
 """
     )
 

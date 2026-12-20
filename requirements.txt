@@ -1,0 +1,4 @@
+streamlit
+pymupdf
+pymupdf4llm
+Pillow

@@ -606,7 +606,7 @@ with st.expander("🔒 Privacy & ⚖️ Terms of use"):
   resulting from the use of this tool, or from its unavailability.
 - These terms may change at any time.
 
-**Contact:** {dailytrendyus@gmail.com}
+**Contact:** {CONTACT_EMAIL}
 """
     )
 
